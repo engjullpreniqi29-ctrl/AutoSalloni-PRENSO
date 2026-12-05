@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regjistrohu | PRENSO Motors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="auth-page">
+  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="PRENSO Motors - Ballina"><span class="brand-mark">P</span><span>PRENSO <strong>Motors</strong></span></a><button class="menu-toggle" type="button" aria-label="Hap menune" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" aria-label="Navigimi kryesor"><a href="index.html">Ballina</a><a href="veturat.html">Veturat</a><a href="sherbimet.html">Sherbimet</a><a class="nav-login" href="login.html">Hyr</a><a class="nav-register active" href="register.html">Regjistrohu <span aria-hidden="true">↗</span></a></nav></div></header>
+
+  <main class="auth-main register-main"><div class="container auth-layout"><section class="auth-visual"><span class="section-kicker">BASHKOHU ME NE</span><h1>Fillon ketu <span>udhetimi yt.</span></h1><p>Krijo llogarine tende dhe qendro prane ofertave te PRENSO Motors.</p><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1100&q=85" alt="Vetura luksoze ne rruge"><div class="auth-visual-caption">PRENSO MOTORS <span>•</span> YOUR NEXT DRIVE</div></section>
+      <section class="auth-card register-card"><div class="auth-heading"><span class="section-kicker">KRIJO LLOGARI</span><h2>Regjistrohu</h2><p>Ploteso te dhenat per te krijuar llogarine.</p></div>
+        <form class="account-form" id="register-form">
+          <div class="form-row"><div><label for="full-name">Emri dhe mbiemri</label><input id="full-name" name="fullName" type="text" placeholder="Emri Mbiemri" autocomplete="name" required></div><div><label for="phone">Numri i telefonit</label><input id="phone" name="phone" type="tel" placeholder="+383 4X XXX XXX" autocomplete="tel" required></div></div>
+          <label for="register-email">Email adresa</label><input id="register-email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+          <div class="form-row"><div><label for="register-password">Fjalekalimi</label><input id="register-password" name="password" type="password" placeholder="Minimum 6 karaktere" autocomplete="new-password" minlength="6" required></div><div><label for="confirm-password">Konfirmo fjalekalimin</label><input id="confirm-password" name="confirmPassword" type="password" placeholder="Perserit fjalekalimin" autocomplete="new-password" minlength="6" required></div></div>
+          <label for="interest">Marka qe preferon</label><select id="interest" name="interest" required><option value="">Zgjedh marken</option><option>BMW</option><option>Mercedes-Benz</option><option>Audi</option><option>Volkswagen</option><option>Tjeter</option></select>
+          <fieldset class="account-type"><legend>Lloji i llogarise</legend><label><input type="radio" name="accountType" value="Personale" required> Personale</label><label><input type="radio" name="accountType" value="Biznes"> Biznes</label></fieldset>
+          <label class="check-label terms-label"><input type="checkbox" name="terms" required> Pranoj kushtet e perdorimit.</label>
+          <button class="btn btn-primary form-submit" type="submit">Krijo llogari <span aria-hidden="true">→</span></button>
+          <p class="form-message" id="register-message" role="status" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">Ke llogari? <a href="login.html">Hyr ketu</a></p>
+      </section></div></main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">P</span><span>PRENSO <strong>Motors</strong></span></a><p>Veture e duhur. Rruge e sigurt.</p><span class="copyright">© <span class="current-year">2026</span> PRENSO Motors</span></div></footer>
+</body>
+</html>
