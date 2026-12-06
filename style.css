@@ -1,0 +1,157 @@
+:root {
+  --bg: #0b0d10;
+  --surface: #12161b;
+  --surface-soft: #191e24;
+  --surface-light: #20262d;
+  --text: #f5f6f7;
+  --muted: #a4abb3;
+  --muted-dark: #747e88;
+  --red: #e51f35;
+  --red-dark: #ba1428;
+  --line: rgba(255, 255, 255, 0.1);
+  --font-body: "DM Sans", sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.site-header {
+  position: relative;
+  z-index: 20;
+  background: rgba(10, 12, 15, 0.96);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-wrap {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.brand-logo {
+  display: block;
+  width: 150px;
+  height: 82px;
+  object-fit: contain;
+}
+
+.brand strong {
+  color: var(--red);
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--red);
+  border-radius: 11px 3px 11px 3px;
+  color: var(--red);
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 800;
+  transform: skew(-7deg);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.main-nav a {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  border-radius: 6px;
+  color: #c3c8ce;
+  font-size: 13px;
+  font-weight: 600;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: #fff;
+  background: rgba(229, 31, 53, 0.12);
+}
+
+.main-nav .nav-login {
+  margin-left: 12px;
+  border: 1px solid var(--line);
+}
+
+.main-nav .nav-register {
+  gap: 9px;
+  margin-left: 2px;
+  padding: 0 19px;
+  background: var(--red);
+  color: #fff;
+}
+
+.main-nav .nav-register:hover,
+.btn-primary:hover {
+  background: var(--red-dark);
+}
