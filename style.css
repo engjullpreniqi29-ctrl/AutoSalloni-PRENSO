@@ -571,3 +571,57 @@ select {
 .car-info {
   padding: 16px;
 }
+.car-title,
+.car-price {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.car-title h3 {
+  overflow: hidden;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.car-year {
+  flex-shrink: 0;
+  color: var(--muted-dark);
+  font-size: 10px;
+}
+
+.car-info > p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.car-info > p span {
+  padding: 0 3px;
+  color: var(--red);
+}
+
+.car-price {
+  margin-top: 17px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.car-price strong {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.car-price a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ff6574;
+  font-size: 10px;
+  font-weight: 700;
+}
