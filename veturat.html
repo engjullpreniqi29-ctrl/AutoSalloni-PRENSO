@@ -40,5 +40,264 @@
         </nav>
       </div>
     </header>
+    <main>
+      <section class="page-banner">
+        <div class="container page-banner-content">
+          <span class="section-kicker">KOLEKSIONI PRENSO</span>
+          <h1>Gjej veturen tende.</h1>
+          <p>
+            Shfleto ofertat tona dhe perdor filtrat per te gjetur modelin qe
+            kerkon.
+          </p>
+          <div class="breadcrumbs">
+            <a href="index.html">Ballina</a><span>/</span><span>Veturat</span>
+          </div>
+        </div>
+      </section>
+      <section class="inventory section-pad">
+        <div class="container inventory-layout">
+          <aside class="filter-panel" aria-label="Filtrat e veturave">
+            <div class="filter-heading">
+              <div>
+                <span class="section-kicker">FILTRO OFERTAT</span>
+                <h2>Kerko veture</h2>
+              </div>
+              <button class="clear-filters" type="reset" form="car-filters">
+                Pastro
+              </button>
+            </div>
+            <form id="car-filters" class="filter-form">
+              <label for="car-search">Kerko sipas emrit</label
+              ><input
+                id="car-search"
+                name="search"
+                type="search"
+                placeholder="p.sh. BMW 320d"
+              />
+              <label for="brand-filter">Marka</label
+              ><select id="brand-filter" name="brand">
+                <option value="">Te gjitha markat</option>
+                <option value="BMW">BMW</option>
+                <option value="Mercedes-Benz">Mercedes-Benz</option>
+                <option value="Audi">Audi</option>
+                <option value="Volkswagen">Volkswagen</option>
+              </select>
+              <label for="fuel-filter">Karburanti</label
+              ><select id="fuel-filter" name="fuel">
+                <option value="">Te gjitha llojet</option>
+                <option value="Nafta">Nafta</option>
+                <option value="Benzine">Benzine</option>
+                <option value="Hibrid">Hibrid</option>
+                <option value="Elektrik">Elektrik</option>
+              </select>
+              <label for="price-filter">Cmimi maksimal</label
+              ><select id="price-filter" name="price">
+                <option value="">Pa kufizim</option>
+                <option value="25000">€25,000</option>
+                <option value="30000">€30,000</option>
+                <option value="35000">€35,000</option>
+                <option value="40000">€40,000</option>
+              </select>
+              <button class="btn btn-primary filter-submit" type="submit">
+                Apliko filtrat <span aria-hidden="true">→</span>
+              </button>
+            </form>
+          </aside>
+          <div class="inventory-content">
+            <div class="inventory-top">
+              <div>
+                <span class="section-kicker">GATI PER RRUGE</span>
+                <h2>Veturat ne shitje</h2>
+              </div>
+              <span class="result-count" id="result-count">6 vetura</span>
+            </div>
+            <div class="car-list inventory-cars" id="car-list">
+              <article
+                class="car-card"
+                data-brand="BMW"
+                data-fuel="Nafta"
+                data-price="29900"
+                data-name="BMW 320d"
+              >
+                <a class="car-image" href="login.html"
+                  ><img
+                    src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80"
+                    alt="BMW 320d e zeze"
+                  /><span class="car-tag">E rekomanduar</span></a
+                >
+                <div class="car-info">
+                  <div class="car-title">
+                    <h3>BMW 320d</h3>
+                    <span class="car-year">2021</span>
+                  </div>
+                  <p>
+                    2.0 Diesel <span>•</span> Automatik <span>•</span> 68,000 km
+                  </p>
+                  <div class="car-price">
+                    <strong>€29,900</strong
+                    ><a href="login.html">Detajet <span>→</span></a>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="car-card"
+                data-brand="Mercedes-Benz"
+                data-fuel="Benzine"
+                data-price="34500"
+                data-name="Mercedes-Benz C 200"
+              >
+                <a class="car-image" href="login.html"
+                  ><img
+                    src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80"
+                    alt="Mercedes-Benz C 200"
+                  /><span class="car-tag tag-light">Premium</span></a
+                >
+                <div class="car-info">
+                  <div class="car-title">
+                    <h3>Mercedes-Benz C 200</h3>
+                    <span class="car-year">2022</span>
+                  </div>
+                  <p>
+                    1.5 Benzine <span>•</span> Automatik <span>•</span> 42,000
+                    km
+                  </p>
+                  <div class="car-price">
+                    <strong>€34,500</strong
+                    ><a href="login.html">Detajet <span>→</span></a>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="car-card"
+                data-brand="Audi"
+                data-fuel="Nafta"
+                data-price="31800"
+                data-name="Audi Q5"
+              >
+                <a class="car-image" href="login.html"
+                  ><img
+                    src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80"
+                    alt="Audi Q5"
+                  /><span class="car-tag">Oferta e javes</span></a
+                >
+                <div class="car-info">
+                  <div class="car-title">
+                    <h3>Audi Q5</h3>
+                    <span class="car-year">2020</span>
+                  </div>
+                  <p>
+                    2.0 TDI <span>•</span> Automatik <span>•</span> 82,000 km
+                  </p>
+                  <div class="car-price">
+                    <strong>€31,800</strong
+                    ><a href="login.html">Detajet <span>→</span></a>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="car-card"
+                data-brand="Volkswagen"
+                data-fuel="Benzine"
+                data-price="23900"
+                data-name="Volkswagen Golf 8"
+              >
+                <a class="car-image" href="login.html"
+                  ><img
+                    src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80"
+                    alt="Volkswagen Golf"
+                  /><span class="car-tag tag-light">Cmim i mire</span></a
+                >
+                <div class="car-info">
+                  <div class="car-title">
+                    <h3>Volkswagen Golf 8</h3>
+                    <span class="car-year">2022</span>
+                  </div>
+                  <p>1.5 TSI <span>•</span> Manual <span>•</span> 39,000 km</p>
+                  <div class="car-price">
+                    <strong>€23,900</strong
+                    ><a href="login.html">Detajet <span>→</span></a>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="car-card"
+                data-brand="BMW"
+                data-fuel="Hibrid"
+                data-price="38900"
+                data-name="BMW X3"
+              >
+                <a class="car-image" href="login.html"
+                  ><img
+                    src="https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=900&q=80"
+                    alt="BMW X3"
+                  /><span class="car-tag">Hibrid</span></a
+                >
+                <div class="car-info">
+                  <div class="car-title">
+                    <h3>BMW X3</h3>
+                    <span class="car-year">2023</span>
+                  </div>
+                  <p>
+                    2.0 Hybrid <span>•</span> Automatik <span>•</span> 24,000 km
+                  </p>
+                  <div class="car-price">
+                    <strong>€38,900</strong
+                    ><a href="login.html">Detajet <span>→</span></a>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="car-card"
+                data-brand="Audi"
+                data-fuel="Benzine"
+                data-price="26900"
+                data-name="Audi A4"
+              >
+                <a class="car-image" href="login.html"
+                  ><img
+                    src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=900&q=80"
+                    alt="Audi A4"
+                  /><span class="car-tag tag-light">Ne stok</span></a
+                >
+                <div class="car-info">
+                  <div class="car-title">
+                    <h3>Audi A4</h3>
+                    <span class="car-year">2021</span>
+                  </div>
+                  <p>
+                    2.0 TFSI <span>•</span> Automatik <span>•</span> 51,000 km
+                  </p>
+                  <div class="car-price">
+                    <strong>€26,900</strong
+                    ><a href="login.html">Detajet <span>→</span></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <p class="empty-state" id="empty-state" hidden>
+              Nuk u gjet asnje veture me keto filtra.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a
+          class="brand footer-brand"
+          href="index.html"
+          aria-label="PRENSO Motors - Ballina"
+          ><img
+            class="brand-logo footer-logo"
+            src="images/prenso-logo.webp"
+            alt="PRENSO Motors"
+        /></a>
+        <p>Veture e duhur. Rruge e sigurt.</p>
+        <span class="copyright"
+          >© <span class="current-year">2026</span> PRENSO Motors</span
+        >
+      </div>
+    </footer>
   </body>
 </html>
