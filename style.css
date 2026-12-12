@@ -976,3 +976,177 @@ select {
   justify-content: center;
   gap: 65px;
 }
+
+.auth-visual {
+  position: relative;
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.auth-visual h1 {
+  max-width: 475px;
+  font-size: clamp(39px, 4.4vw, 55px);
+  letter-spacing: -2.5px;
+}
+
+.auth-visual > p {
+  max-width: 405px;
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+.auth-visual img {
+  width: 100%;
+  max-width: 520px;
+  height: 220px;
+  margin-top: 30px;
+  border-radius: 7px;
+  object-fit: cover;
+  opacity: 0.82;
+}
+
+.auth-visual-caption {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  color: var(--muted-dark);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.auth-visual-caption span {
+  color: var(--red);
+}
+
+.auth-card {
+  width: min(100%, 440px);
+  flex-shrink: 0;
+  padding: 35px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #12161b;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.28);
+}
+
+.auth-heading h2 {
+  margin-top: 8px;
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.auth-heading p {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.account-form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 25px;
+}
+
+.account-form label {
+  font-size: 10px;
+}
+
+.account-form input:not([type="checkbox"]):not([type="radio"]),
+.account-form select {
+  min-height: 45px;
+  font-size: 11px;
+}
+
+.account-form input::placeholder,
+.filter-form input::placeholder {
+  color: #69727c;
+}
+
+.form-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 2px 0 5px;
+}
+
+.check-label {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 8px !important;
+  color: var(--muted) !important;
+  font-size: 10px !important;
+  cursor: pointer;
+}
+
+.check-label input,
+.account-type input {
+  accent-color: var(--red);
+}
+
+.form-options a,
+.auth-switch a {
+  color: #ff6574;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.form-submit {
+  width: 100%;
+  margin-top: 7px;
+}
+
+.form-message {
+  min-height: 18px;
+  color: #7bd99b;
+  font-size: 10px;
+}
+
+.form-message.error {
+  color: #ff7c89;
+}
+
+.auth-switch {
+  margin-top: 17px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10px;
+  text-align: center;
+}
+
+.auth-switch a {
+  margin-left: 4px;
+}
+
+.register-main {
+  padding-top: 36px;
+  padding-bottom: 36px;
+}
+
+.register-main .auth-layout {
+  gap: 45px;
+}
+
+.register-main .auth-visual img {
+  height: 250px;
+}
+
+.register-card {
+  width: min(100%, 510px);
+  padding: 28px 32px;
+}
+
+.register-card .account-form {
+  gap: 9px;
+  margin-top: 18px;
+}
