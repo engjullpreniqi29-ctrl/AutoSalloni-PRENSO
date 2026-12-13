@@ -1364,3 +1364,244 @@ fieldset {
   .car-card {
     flex-basis: calc(50% - 10px);
   }
+
+  .car-image img {
+    height: 165px;
+  }
+
+  .about-strip-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    padding: 27px;
+  }
+
+  .about-strip-copy h2 {
+    font-size: 20px;
+  }
+
+  .footer-inner {
+    min-height: 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 23px;
+    padding-bottom: 23px;
+  }
+
+  .inventory-layout {
+    flex-direction: column;
+  }
+
+  .filter-panel {
+    width: 100%;
+  }
+
+  .filter-form {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: flex-end;
+  }
+
+  .filter-form > label {
+    width: calc(50% - 6px);
+    flex: 1 1 calc(50% - 6px);
+  }
+
+  .filter-form input,
+  .filter-form select {
+    width: 100%;
+  }
+
+  .filter-submit {
+    flex: 1 1 100%;
+  }
+
+  .inventory-content {
+    width: 100%;
+  }
+
+  .inventory-cars .car-image img {
+    height: 160px;
+  }
+
+  .service-card {
+    gap: 15px;
+    padding: 20px 4px;
+  }
+
+  .service-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .service-copy h3 {
+    font-size: 14px;
+  }
+
+  .service-copy p {
+    font-size: 11px;
+  }
+
+  .section-heading-note {
+    max-width: 100%;
+  }
+
+  .service-cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 27px;
+  }
+
+  .auth-main {
+    padding: 35px 0;
+  }
+
+  .auth-layout,
+  .register-main .auth-layout {
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .auth-visual {
+    width: 100%;
+    padding: 0;
+  }
+
+  .auth-visual h1 {
+    max-width: 560px;
+    font-size: 41px;
+  }
+
+  .auth-visual img {
+    height: 190px;
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  .auth-card,
+  .register-card {
+    width: 100%;
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .brand {
+    font-size: 16px;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    font-size: 20px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+    letter-spacing: -2px;
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .hero-stats {
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .hero-stats strong {
+    font-size: 19px;
+  }
+
+  .hero-stats span {
+    max-width: 88px;
+    font-size: 9px;
+  }
+
+  .hero-visual img {
+    height: 210px;
+  }
+
+  .search-panel {
+    padding: 21px;
+  }
+
+  .car-card,
+  .inventory-cars .car-card {
+    flex-basis: 100%;
+  }
+
+  .car-image img,
+  .inventory-cars .car-image img {
+    height: 205px;
+  }
+
+  .section-heading h2 {
+    font-size: 23px;
+  }
+
+  .page-banner-content {
+    min-height: 245px;
+  }
+
+  .page-banner h1 {
+    font-size: 38px;
+    letter-spacing: -1.8px;
+  }
+
+  .filter-panel {
+    padding: 18px;
+  }
+
+  .service-number {
+    width: 22px;
+  }
+
+  .service-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+
+  .service-card {
+    gap: 11px;
+  }
+
+  .service-copy h3 {
+    font-size: 12px;
+  }
+
+  .service-copy p {
+    font-size: 10px;
+  }
+
+  .service-arrow {
+    font-size: 18px;
+  }
+
+  .auth-card,
+  .register-card {
+    padding: 25px 20px;
+  }
+
+  .auth-visual h1 {
+    font-size: 38px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .auth-visual img {
+    height: 165px;
+  }
+}
