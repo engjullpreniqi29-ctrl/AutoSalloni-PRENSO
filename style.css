@@ -460,6 +460,9 @@ select {
   font-size: 11px;
   font-weight: 600;
 }
+fieldset {
+  border: none;
+}
 
 .quick-search-form select,
 .filter-form input,
@@ -967,7 +970,11 @@ select {
   display: flex;
   align-items: center;
   padding: 55px 0;
-  background: radial-gradient(ellipse at 12% 60%, rgba(229, 31, 53, 0.08), transparent 38%);
+  background: radial-gradient(
+    ellipse at 12% 60%,
+    rgba(229, 31, 53, 0.08),
+    transparent 38%
+  );
 }
 
 .auth-layout {
