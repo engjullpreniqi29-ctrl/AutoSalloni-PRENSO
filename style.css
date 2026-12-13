@@ -1157,3 +1157,210 @@ fieldset {
   gap: 9px;
   margin-top: 18px;
 }
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.form-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.account-type {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 19px;
+  padding: 0;
+  border: 0;
+}
+
+.account-type legend {
+  width: 100%;
+  margin-bottom: 6px;
+  color: #dce0e4;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.account-type label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.terms-label {
+  margin-top: 2px;
+}
+
+@media (max-width: 980px) {
+  .hero-content {
+    min-height: 500px;
+  }
+
+  .hero-copy {
+    width: 48%;
+  }
+
+  .hero-visual {
+    width: 52%;
+  }
+
+  .hero-visual img {
+    height: 330px;
+  }
+
+  .quick-search-form {
+    flex-wrap: wrap;
+  }
+
+  .search-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .quick-search-form {
+    width: 100%;
+  }
+
+  .auth-layout,
+  .register-main .auth-layout {
+    gap: 30px;
+  }
+
+  .auth-visual h1 {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 34px, 600px);
+  }
+
+  .nav-wrap {
+    min-height: 70px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 15px 17px 18px;
+    border-bottom: 1px solid var(--line);
+    background: #0b0d10;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .main-nav a {
+    justify-content: flex-start;
+    padding: 0 13px;
+  }
+
+  .main-nav .nav-login,
+  .main-nav .nav-register {
+    margin-left: 0;
+  }
+
+  .main-nav .nav-register {
+    justify-content: center;
+  }
+
+  .hero-content {
+    min-height: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    padding-top: 52px;
+    padding-bottom: 28px;
+  }
+
+  .hero-copy,
+  .hero-visual {
+    width: 100%;
+    max-width: none;
+  }
+
+  .hero-copy {
+    padding-top: 0;
+  }
+
+  .hero h1 {
+    max-width: 520px;
+    font-size: clamp(42px, 10vw, 58px);
+  }
+
+  .hero-copy > p {
+    max-width: 500px;
+  }
+
+  .hero-stats {
+    margin-top: 31px;
+  }
+
+  .hero-visual img {
+    height: 265px;
+    mask-image: linear-gradient(180deg, #000 0%, #000 100%);
+  }
+
+  .hero-side-note {
+    right: 0;
+  }
+
+  .section-pad {
+    padding: 52px 0;
+  }
+
+  .quick-search {
+    padding-top: 24px;
+    padding-bottom: 8px;
+  }
+
+  .quick-search-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .quick-search-form label {
+    width: 100%;
+  }
+
+  .search-submit {
+    width: 100%;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .car-card {
+    flex-basis: calc(50% - 10px);
+  }
